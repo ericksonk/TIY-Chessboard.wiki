@@ -12,3 +12,6 @@ moves are recorded by assigning the current location of the piece ([6,4]) to whe
 
 ### What should happen when a piece is captured?
 when a piece is captured it should be replaces with the item that captured it.
+
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array#Creating_a_two-dimensional_array
