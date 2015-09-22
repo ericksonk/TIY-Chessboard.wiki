@@ -1,0 +1,4 @@
+- I can click on a piece so that I can select that piece to be moved.
+- I can click on where I want to move the selected piece so that the selected piece can move.
+- I can move a piece to an empty value so that I can replace that value.
+- I can move a piece to a value of an opposing piece so that I can capture that value.
